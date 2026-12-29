@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio privé</title>
+  <meta name="description" content="Cette page s’ouvre avec le lien envoyé par son auteur.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#0B0D14">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Sécurité : rien ne vient d'ailleurs que de ce site et du coffre ouvert (blob:). -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' blob:; img-src 'self' blob:; font-src 'self' blob:; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+
+  <!-- Aperçu du lien dans un message : aucun nom, aucun contenu. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Portfolio privé">
+  <meta property="og:description" content="Cette page s’ouvre avec le lien envoyé par son auteur.">
+  <meta property="og:image" content="https://pocome-pro.github.io/portfolio/apercu.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="verrou.css">
+  <script defer src="coffre.js"></script>
+  <script defer src="cordes.js"></script>
+  <script defer src="verrou.js"></script>
+</head>
+<body>
+  <main class="verrou">
+    <h1><span>Portfolio</span> <span>privé<i class="lumiere" aria-hidden="true"></i></span></h1>
+    <form class="porte" autocomplete="off">
+      <p>Il s’ouvre avec le lien envoyé par son auteur.</p>
+      <label for="code">Lien ou code reçu</label>
+      <input id="code" name="code" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <button type="submit">Ouvrir</button>
+      <p class="message" role="status"></p>
+    </form>
+    <noscript><p class="sans-script">Cette page a besoin de JavaScript pour s’ouvrir.</p></noscript>
+  </main>
+</body>
+</html>
